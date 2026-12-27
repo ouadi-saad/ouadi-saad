@@ -6,7 +6,7 @@
 
 
 ## Tools
-Plecs, C, Python, PSpice, Matlab, Photoshop, Premier Pro 
+Plecs, Matlab/SimuLink, C, Python, PSpice, Photoshop, Premier Pro 
 <!-- ✏️ only what you actually use, e.g. MATLAB/Simulink · Python · LaTeX -->
 
 ## Contact
